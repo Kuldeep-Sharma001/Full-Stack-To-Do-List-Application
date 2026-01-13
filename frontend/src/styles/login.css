@@ -1,0 +1,33 @@
+.login-container{
+     width: 80vw;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px 1.5px blue;
+    display: flex;
+    flex-direction: column;
+}
+.email, .password,.name{
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+    outline-color: rgb(1, 27, 103);
+    box-shadow: 0 0 4px 0 rgb(1, 27, 103);
+    font-size: 14px;   
+    resize: vertical;
+}
+.login-btn{
+    width: 100%;
+    margin: 10px auto;
+    padding: 7px;
+}
+.res-msg{
+    color: rgb(220, 1, 1);
+    background-color: rgb(244, 134, 134);
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}

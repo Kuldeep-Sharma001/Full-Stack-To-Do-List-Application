@@ -1,0 +1,69 @@
+/* Navbar container */
+#nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* ensures children stretch to full height */
+  padding: 0;
+  height: 60px;
+  background: linear-gradient(to right, #3e34fe, #2776f6);
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo styling */
+.logo {
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  height: 100%;
+}
+
+/* Nav links container */
+.nav-links {
+  display: flex;
+  justify-content: end;
+  flex-grow: 1;
+  margin: 3px 80px 3px 0;
+  padding: 0;
+  list-style: none;
+  height: 90%;
+}
+
+/* NavLink base styles */
+.nav-links a,.logout {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 1.5rem;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: background 0.3s ease;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Hover and active styles */
+.nav-links a:hover, .logout:hover,
+.nav-links .active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive: keep row layout on small screens */
+@media (max-width: 600px) {
+  #nav {
+    flex-wrap: nowrap;
+  }
+
+  .nav-links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+}
