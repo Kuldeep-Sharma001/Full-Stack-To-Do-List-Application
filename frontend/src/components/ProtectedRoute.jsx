@@ -1,15 +1,12 @@
-import { useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { Navigate } from "react-router-dom";
 
 export default function ProtectedRoute({ children }) {
-  const navigate = useNavigate();
-  const login = localStorage.getItem('login');
+  const login = localStorage.getItem("login");
 
-  useEffect(() => {
-    if (!login) {
-      navigate('/login');
-    }
-  }, [login, navigate]);
+ 
+  if (!login) {
+    return <Navigate to="/login" replace />;
+  }
 
-  return login ? children : null;
+  return children;
 }
